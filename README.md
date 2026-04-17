@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Mohamed 👋
 
-<!--
-**MohamedBouabdallah/MohamedBouabdallah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc in Quantitative Economics (École Normale Supérieure (ENS) / Paris School of Economics)
 
-Here are some ideas to get you started:
+📊 Aspiring Data Scientist with a strong background in econometrics and data analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Project
+
+### Telco Customer Churn Prediction
+
+End-to-end machine learning project designed to identify customers at risk of leaving and support retention decisions.
+
+* 🔍 Exploratory data analysis & business insights
+* 🤖 Model training (Random Forest, XGBoost)
+* 📈 Model evaluation & comparison
+* 🧠 Interpretability with SHAP
+* 💡 Actionable retention recommendations
+* ⚙️ FastAPI deployment + Streamlit dashboard
+
+🔗 [Repository](https://github.com/MohamedBouabdallah/telco-churn)  
+
+🔗 [Dashboard](https://telco-customer-retention-dashboard.streamlit.app/)
+
+🔗 [API](https://telco-churn-api-ea9o.onrender.com/docs)
+
+---
+
+## 🛠️ Skills
+
+* **Languages:** Python, R, SQL, Stata
+* **Data Science:** Machine Learning, Model Evaluation, Feature Engineering
+* **Tools:** scikit-learn, pandas, SHAP, FastAPI, Streamlit, Docker, Poetry
+* **Other:** Statistics, Econometrics, Causal Inference
+
+---
+
+## 📫 Contact
+
+* [LinkedIn](www.linkedin.com/in/mohamed-bouabdallah-1b1b94256)
+
+---
